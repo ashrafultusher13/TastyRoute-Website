@@ -1,0 +1,152 @@
+<html>
+  <head>
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+      h1,
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      table {
+        box-shadow: 5px 5px 10px 1px var(--gold-finger);
+      }
+
+      th,
+      td,
+      tr {
+        padding: 15px;
+
+        text-align: center;
+
+        font-size: 20px;
+      }
+      table,
+      td,
+      th {
+        border-collapse: collapse;
+
+        border: 1px solid #f2bd12;
+
+        background-color: #fcf1cc;
+
+        border-radius: 0.75rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar flex between wrapper">
+        <a href="index.html" class="logo">TastyRoute</a>
+
+        <!-- DESKTOP MENU -->
+        <ul class="nav-list flex gap-3">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="menu.html">Menu</a>
+          </li>
+          <li>
+            <a href="delivery.html">Delivery Time</a>
+          </li>
+          <li>
+            <a href="aboutus.html">About Us</a>
+          </li>
+          <li>
+            <a href="contactus.html">Contact Us</a>
+          </li>
+          <li>
+            <button id="themeToggle">Change Theme</button>
+          </li>
+        </ul>
+        <div class="desktop-action flex gap-2">
+          <a href="#" class="cart-icon">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-value">0</span>
+          </a>
+          <a href="#" class="btn">
+            Sign in &nbsp;
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          </a>
+          <a href="#" class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+          </a>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <ul class="mobile-menu">
+          <li>
+            <a href="#">Home</a>
+          </li>
+          <li>
+            <a href="menu.html">Menu</a>
+          </li>
+          <li>
+            <a href="delivery.html">Delivery Time</a>
+          </li>
+          <li>
+            <a href="#">About Us</a>
+          </li>
+          <li>
+            <a href="#">Contacts</a>
+          </li>
+          <li>
+            <a href="#" class="btn">
+              Sign in &nbsp;
+              <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <h2><i>OUR TEAM</i></h2>
+    <h1>Team TastyRoute</h1>
+    <table align="center" class="wrapper" width="80%">
+      <tr>
+        <th>Name</th>
+        <th>Role</th>
+        <th>Phone</th>
+        <th>E-mail</th>
+      </tr>
+
+      <tr>
+        <td>MD. Ashraful Islam Tusher</td>
+        <td>CEO</td>
+        <td>01721024625</td>
+        <td>ashrafultusher703@gmail.com</td>
+      </tr>
+
+      <tr>
+        <td>MD.Fahim Hasan Chowdhury Alif</td>
+        <td>Product Manager</td>
+        <td>01757272906</td>
+        <td>fh6067308@gmail.com</td>
+      </tr>
+
+      <tr>
+        <td>Nasarul Islam Apon</td>
+        <td>Business Analyst</td>
+        <td>01857718061</td>
+        <td>nasarulapon69@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Nabil Hasan Talukder</td>
+        <td>Head of Operations</td>
+        <td>01848255385</td>
+        <td>talukderna2014@gmail.com</td>
+      </tr>
+    </table>
+    <script src="script.js"></script>
+  </body>
+</html>
